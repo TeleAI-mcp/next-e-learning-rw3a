@@ -1,2 +1,3 @@
-# next-e-learning-rw3a
-Automated issue comment bot repository
+# Next E Learning Rw3A
+
+Automated issue comment bot repository.
